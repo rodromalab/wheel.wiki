@@ -1,4 +1,12 @@
-Hardware is controlled via Python 3 interface provided here--tested specifically with Python 3.7. Python 3 can be obtained via the [Anaconda distribution](https://www.anaconda.com/products/individual), which includes many of the dependencies required here and many packages useful for scientific programming. Additionally, pyserial will need to be installed as it's not included in the Anaconda distribution by default.
+## Python setup
+Hardware is controlled via Python 3 interface provided here--tested specifically with Python 3.7. Python 3 can be obtained via the [Anaconda distribution](https://www.anaconda.com/products/individual), which includes many of the dependencies required here and many packages useful for scientific programming. Pyserial may or may not come pre-installed with your Anaconda distribution. If not install pyserial before using this package.
+
+Packages needed for this project include:
+- Numpy
+- Matplotlib
+- Pyserial
+- H5py
+- Pillow
 
 ## Running an experiment
 Execute `wheel.py` to begin experimentation. This can be done a number of ways, including executing `python path/to/wheel.py` from the terminal/command prompt. A user interface will appear where experimental conditions and metadata can be entered. The interface will also upload parameters to the Arduino and begin experimentation.
@@ -16,4 +24,4 @@ Choose the port corresponding to the Arduino you will use for hardware control. 
 Notes can be edited until the session ends. All other data is locked when you begin the session.
 
 ### Saved file
-Data is stored as an HDF5 file. If an HDF5 file that already exists is selected as the save file, new data will be appended to it. Data is organized by date and subject.
+Data is stored as an HDF5 file. You can append data from multiple sessions into a single HDF5 file by selecting save file destination. Data is organized by date and subject.
