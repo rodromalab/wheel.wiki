@@ -9,7 +9,9 @@ Packages needed for this project include:
 - Pillow
 
 ## Running an experiment
-Execute `wheel.py` to begin experimentation. This can be done a number of ways, including executing `python path/to/wheel.py` from the terminal/command prompt. A user interface will appear where experimental conditions and metadata can be entered. The interface will also upload parameters to the Arduino and begin experimentation.
+Execute `wheel.py` to begin experimentation. This can be done a number of ways, including executing `python path/to/wheel.py` from the terminal/command prompt. If you are using Windows, your Anaconda installation will likely require you to open the "Anaconda Prompt" instead of the normal command prompt in order to activate the conda environment.
+
+A user interface will appear where experimental conditions and metadata can be entered. The interface will also upload parameters to the Arduino and begin experimentation.
 
 ### Workflow
 1. Define parameters
