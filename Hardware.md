@@ -15,6 +15,6 @@ If a different camera is to be used, ensure that it can take a digital signal to
 
 ### Schematic
 
-![wiring-diagram](https://github.com/rlung/wheel/blob/master/track_wheel/wiring.png)
+![wiring-diagram](https://github.com/rodromalab/wheel/blob/master/hardware/wiring.png)
 
 
